@@ -13,7 +13,7 @@
   <br>
 
   <h2>
-    <a href="YOUR_ANDROID_RELEASE_LINK">
+    <a href="https://github.com/idontknown001/Softnex-VPN-Shield-Mobile-APK/releases/tag/latest">
       ⬇ Download for Android
     </a>
   </h2>
